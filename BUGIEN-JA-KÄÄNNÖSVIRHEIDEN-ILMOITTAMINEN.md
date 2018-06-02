@@ -1,5 +1,5 @@
 # Mitä ensin?
-Kun havaitset bugin, kokeile muuttaa järjestelmän kieli ensin englanniksi (US/UK) ja kokeile samaa englannin kielellä. Mikäli bugi ei ilmeenny englanninkielellä, on bugi suomenkielisessä käännöksessä. Tämän jälkeen tee [bugi-ilmoitus](https://github.com/dogiex/MA-XML-9.0-FINNISH/issues). Jos bugi ilmestyy myös englanniksi, olet väärässä paikassa. Tee silloin bugi-ilmoitus [Xiaomi.eu](https://xiaomi.eu/community/forums/bugs.20/) -osoitteessa.
+Kun havaitset bugin, kokeile muuttaa järjestelmän kieli ensin englanniksi (US/UK) ja kokeile samaa englannin kielellä. Mikäli bugi ei ilmeenny englanninkielellä, on bugi suomenkielisessä käännöksessä. Tämän jälkeen tee [bugi-ilmoitus](https://github.com/dogiex/MIUI-XML-10-FINNISH/issues). Jos bugi ilmestyy myös englanniksi, olet väärässä paikassa. Tee silloin bugi-ilmoitus [Xiaomi.eu](https://xiaomi.eu/community/forums/bugs.20/) -osoitteessa.
 
 # Mitä kerron ilmoituksessa?
 Ilmoituksessa sinun tulee antaa mahdollisimman tarkat tiedot, miten ja missä bugi ilmestyy. Anna otsikoksi mahdollisimman kuvaava ja ytimekäs teksti, josta selviää jo suurin osa bugista. Kerro ilmoituksessasi laitteesi tarkka nimi sekä käyttämäsi järjestelmäversio ja selitys bugista.
